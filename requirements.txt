@@ -1,0 +1,9 @@
+streamlit>=1.35.0
+pandas>=2.0.0
+plotly>=5.18.0
+psutil>=5.9.8
+pywin32>=306; sys_platform == 'win32'
+easyocr>=1.7.1
+opencv-python-headless>=4.9.0
+Pillow>=10.2.0
+numpy>=1.26.0

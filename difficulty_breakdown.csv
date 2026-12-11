@@ -1,0 +1,4 @@
+﻿Model Yaklaşımı,Kolay Senaryo Doğruluğu (%),Orta Senaryo Doğruluğu (%),Zor (Belirsiz) Senaryo Doğruluğu (%)
+1. NLP-Only (Sadece Metin),93.3,65.0,12.0
+2. NLP + Sistem Verileri,100.0,100.0,68.0
+3. Tam Multimodal (Önerilen),100.0,100.0,100.0
